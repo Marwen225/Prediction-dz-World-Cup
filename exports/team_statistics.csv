@@ -1,0 +1,5 @@
+Équipe,Classement_FIFA,Rating_Elo,Buts_Marqués_Moy,Buts_Concédés_Moy,Forme_Récente_Points,Force_Offensive,Force_Défensive,Experience_CM,Coef_vs_Argentine,Coef_vs_Algérie,Coef_vs_Autriche,Coef_vs_Jordanie,Différence_Buts_Moy,Ratio_Offensif_Défensif,Score_Forme,Strength_Score
+Argentine,2,2137,2.15,0.65,13,2.35,0.55,18,1.0,0.75,0.65,0.85,1.5,3.3076923076923075,86.66666666666667,1.0
+Algérie,35,1613,1.45,0.95,10,1.55,0.88,4,0.25,1.0,0.45,0.7,0.5,1.5263157894736843,66.66666666666666,0.40394181245912364
+Autriche,24,1712,1.7,1.05,10,1.82,0.98,7,0.35,0.55,1.0,0.7,0.6499999999999999,1.6190476190476188,66.66666666666666,0.5480450866579464
+Jordanie,66,1442,1.05,1.4,5,1.15,1.35,1,0.15,0.45,0.3,1.0,-0.34999999999999987,0.7500000000000001,33.33333333333333,0.0
